@@ -39,7 +39,7 @@ padding: 15px;
 .section-title {
     color: brown;
     text-align: 10px;
-    font-family: 'Times New Roman', Times, serif;
+    font-family: 'Roboto', sans-serif;
 }
 
 p {
@@ -95,5 +95,5 @@ button{
 #home 
 p{
     text-align: justify;
-    font-family: 'Times New Roman', Times, serif;
+    font-family: 'Roboto', sans-serif;
 }
